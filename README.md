@@ -127,16 +127,5 @@ Postman tests for each endpoint:
 - Returning custom status codes and messages with `ResponseEntity`
 - Testing APIs with Postman
 
-## Future Improvements
 
-- Store data in a real database (MySQL or PostgreSQL) using Spring Data JPA
-- Use Bean Validation annotations (`@Valid`, `@NotBlank`, `@Email`)
-- Add a service layer and a global exception handler
-- Add pagination and search
-- Write unit tests
 
-## Author
-
-**Dipu Mondol**
-ICT Student, Mawlana Bhashani Science and Technology University (MBSTU)
-GitHub: [your-username](https://github.com/your-username)
